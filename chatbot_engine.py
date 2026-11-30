@@ -331,6 +331,7 @@ class ChatbotEngine:
 
     def _build(self, tag: str, score: float, urgent: bool, cat, message: str = "",
                show_all: bool = False) -> dict:
+        urgent = urgent or tag == URGENT_TAG
         intent = self.intents.get(tag) or self.intents[FALLBACK_TAG]
         text = self._pick_response(intent, message, show_all)
 
