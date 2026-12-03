@@ -1,0 +1,101 @@
+kalimat,label
+halo kak mau tanya dong,salam
+pagi bot,salam
+assalamualaikum catbot,salam
+permisi numpang tanya ya,salam
+selamat sore catbot,salam
+kasih makan apa ya buat kucingku,makanan_kucing
+kucing boleh dikasih tulang ayam gak,makanan_kucing
+makanan berbahaya untuk kucing apa saja,makanan_kucing
+lebih baik pakai pakan basah atau kering,makanan_kucing
+boleh gak kucing makan ikan tuna kaleng,makanan_kucing
+merk makanan kucing yang bagus apa,makanan_kucing
+sehari sebaiknya kucing dikasih makan berapa kali,jadwal_makan
+takaran makan kucing dewasa berapa gram,jadwal_makan
+jam berapa sebaiknya kucing diberi makan,jadwal_makan
+boleh gak mangkuk makan kucing dibiarkan penuh seharian,jadwal_makan
+kucingku makannya banyak banget apa normal,jadwal_makan
+kucing minum air berapa banyak per hari,minum_kucing
+kucingku malas minum air putih,minum_kucing
+air minum kucing sebaiknya diganti kapan,minum_kucing
+boleh gak kasih kucing susu sapi,minum_kucing
+perlu gak beli air mancur minum untuk kucing,minum_kucing
+cara bersihin telinga kucing gimana,kebersihan_kucing
+kuku kucing perlu dipotong gak,kebersihan_kucing
+cara menyikat gigi kucing,kebersihan_kucing
+mata kucing saya belekan harus diapakan,kebersihan_kucing
+kucingku bau badan padahal sudah dimandikan,kebersihan_kucing
+seberapa sering kucing dimandikan,mandi_kucing
+kucing saya takut kalau dimandikan,mandi_kucing
+boleh pakai sabun mandi biasa untuk kucing,mandi_kucing
+habis mandi kucing harus dikeringkan pakai apa,mandi_kucing
+apa itu mandi kering untuk kucing,mandi_kucing
+bulu kucing saya rontok parah,perawatan_bulu
+sisir yang bagus untuk kucing berbulu panjang,perawatan_bulu
+bulu kucing persia kusut terus gimana,perawatan_bulu
+cara mengatasi bola bulu di perut kucing,perawatan_bulu
+berapa kali seminggu bulu kucing perlu disisir,perawatan_bulu
+pasir kucing berapa lama diganti,litter_box
+kucing pipis di sembarang tempat,litter_box
+letak bak pasir kucing yang benar,litter_box
+pasir gumpal atau yang biasa lebih bagus,litter_box
+kucing saya mogok pakai litter box kenapa,litter_box
+kucing saya lemes banget hari ini,kesehatan_kucing
+kucing muntah muntah terus,kesehatan_kucing
+kucingku diare sejak kemarin,kesehatan_kucing
+kapan harus bawa kucing ke dokter hewan,kesehatan_kucing
+kucing saya bersin dan matanya berair,kesehatan_kucing
+obat cacing untuk kucing perlu gak,kesehatan_kucing
+kucing saya kejang kejang,darurat_kesehatan
+kucing tadi keracunan,darurat_kesehatan
+kucing saya sesak nafas,darurat_kesehatan
+kucing saya habis ditabrak motor,darurat_kesehatan
+kucing saya tidak bisa pipis dari kemarin,darurat_kesehatan
+anak kucing umur 2 minggu dikasih susu apa,perawatan_anak_kucing
+cara merawat kucing yang baru lahir,perawatan_anak_kucing
+kapan anak kucing boleh dipisah dari induknya,perawatan_anak_kucing
+anak kucing saya kedinginan harus gimana,perawatan_anak_kucing
+anak kucing umur berapa bisa makan makanan biasa,perawatan_anak_kucing
+kenapa kucing suka mencakar sofa,perilaku_kucing
+kenapa kucing saya mengeong terus malam hari,perilaku_kucing
+kucing suka injak injak badan saya kenapa,perilaku_kucing
+kucing saya suka menggigit tangan padahal lagi main,perilaku_kucing
+kucing sering sembunyi di bawah kasur,perilaku_kucing
+apa artinya kucing mendengkur,perilaku_kucing
+makasih banyak ya,penutup
+oke sudah jelas terima kasih,penutup
+dadah catbot,penutup
+cukup segitu dulu ya thanks,penutup
+bye bye catbot,penutup
+kucing saya stres setelah pindah rumah,stres_adaptasi
+cara membuat kucing tenang,stres_adaptasi
+kucing takut sama suara petasan,stres_adaptasi
+kucing baru di rumah belum mau keluar dari kandang,stres_adaptasi
+kucingku kayak cemas terus dan sembunyi,stres_adaptasi
+cuaca panas banget kucing saya kepanasan,suhu_cuaca
+kucing kedinginan waktu hujan,suhu_cuaca
+suhu ruangan yang nyaman untuk kucing berapa,suhu_cuaca
+kucing saya terengah engah padahal tidak habis main,suhu_cuaca
+gimana caranya biar kucing tetap adem di rumah,suhu_cuaca
+kapan jadwal vaksin untuk anak kucing,vaksin_steril
+kucing betina kapan boleh disteril,vaksin_steril
+kucing jantan bisa dikebiri umur berapa,vaksin_steril
+vaksin apa saja yang wajib untuk kucing,vaksin_steril
+kucing saya perlu divaksin rabies gak,vaksin_steril
+vaksin booster kucing diulang tiap berapa lama,vaksin_steril
+siapa presiden indonesia sekarang,fallback
+cara membuat nasi goreng enak,fallback
+harga laptop gaming terbaru,fallback
+jelaskan teori relativitas,fallback
+rekomendasi film horor,fallback
+cuaca besok di jakarta bagaimana,fallback
+asdfghjkl,fallback
+bagaimana cara merawat tanaman hias,fallback
+harga kucing persia berapa,fallback
+cara melatih kucing supaya bisa duduk,fallback
+nama nama kucing yang lucu,fallback
+apa kamu robot atau manusia,fallback
+cara membuat website dengan flask,fallback
+kucing hitam pembawa sial benar tidak,fallback
+jam berapa sekarang,fallback
+resep kue brownies,fallback

@@ -1,0 +1,100 @@
+
+Jumlah kalimat uji : 100
+Jumlah data latih  : 320 pola, 16 intent
+
+Metode                   Akurasi  Macro-F1
+Mesin aturan               0.840     0.840
+ML (TF-IDF + LogReg)       0.880     0.882
+
+=== Laporan per intent: MESIN ATURAN ===
+                       precision    recall  f1-score   support
+
+    darurat_kesehatan       1.00      1.00      1.00         5
+             fallback       0.75      0.94      0.83        16
+         jadwal_makan       0.75      0.60      0.67         5
+    kebersihan_kucing       1.00      0.80      0.89         5
+     kesehatan_kucing       0.80      0.67      0.73         6
+           litter_box       1.00      1.00      1.00         5
+       makanan_kucing       0.67      1.00      0.80         6
+         mandi_kucing       0.80      0.80      0.80         5
+         minum_kucing       0.80      0.80      0.80         5
+              penutup       1.00      1.00      1.00         5
+perawatan_anak_kucing       1.00      0.80      0.89         5
+       perawatan_bulu       1.00      0.80      0.89         5
+      perilaku_kucing       0.67      1.00      0.80         6
+                salam       1.00      0.80      0.89         5
+       stres_adaptasi       1.00      0.40      0.57         5
+           suhu_cuaca       1.00      0.80      0.89         5
+        vaksin_steril       0.83      0.83      0.83         6
+
+             accuracy                           0.84       100
+            macro avg       0.89      0.83      0.84       100
+         weighted avg       0.87      0.84      0.84       100
+
+
+=== Laporan per intent: ML ===
+                       precision    recall  f1-score   support
+
+    darurat_kesehatan       1.00      0.80      0.89         5
+             fallback       0.73      1.00      0.84        16
+         jadwal_makan       1.00      0.60      0.75         5
+    kebersihan_kucing       1.00      0.80      0.89         5
+     kesehatan_kucing       1.00      0.67      0.80         6
+           litter_box       1.00      1.00      1.00         5
+       makanan_kucing       0.75      1.00      0.86         6
+         mandi_kucing       0.80      0.80      0.80         5
+         minum_kucing       1.00      0.80      0.89         5
+              penutup       0.83      1.00      0.91         5
+perawatan_anak_kucing       1.00      0.80      0.89         5
+       perawatan_bulu       1.00      1.00      1.00         5
+      perilaku_kucing       0.86      1.00      0.92         6
+                salam       1.00      1.00      1.00         5
+       stres_adaptasi       1.00      0.60      0.75         5
+           suhu_cuaca       1.00      0.80      0.89         5
+        vaksin_steril       0.86      1.00      0.92         6
+
+             accuracy                           0.88       100
+            macro avg       0.93      0.86      0.88       100
+         weighted avg       0.91      0.88      0.88       100
+
+=== Kalimat yang salah diprediksi ===
+- 'pagi bot'
+    benar=salam | aturan=fallback X | ml=salam
+- 'boleh gak mangkuk makan kucing dibiarkan penuh seharian'
+    benar=jadwal_makan | aturan=makanan_kucing X | ml=makanan_kucing X
+- 'kucingku makannya banyak banget apa normal'
+    benar=jadwal_makan | aturan=makanan_kucing X | ml=fallback X
+- 'boleh gak kasih kucing susu sapi'
+    benar=minum_kucing | aturan=fallback X | ml=penutup X
+- 'cara bersihin telinga kucing gimana'
+    benar=kebersihan_kucing | aturan=kesehatan_kucing X | ml=kebersihan_kucing
+- 'kucingku bau badan padahal sudah dimandikan'
+    benar=kebersihan_kucing | aturan=kebersihan_kucing | ml=mandi_kucing X
+- 'kucing saya takut kalau dimandikan'
+    benar=mandi_kucing | aturan=perilaku_kucing X | ml=mandi_kucing
+- 'boleh pakai sabun mandi biasa untuk kucing'
+    benar=mandi_kucing | aturan=mandi_kucing | ml=makanan_kucing X
+- 'berapa kali seminggu bulu kucing perlu disisir'
+    benar=perawatan_bulu | aturan=fallback X | ml=perawatan_bulu
+- 'kucing saya lemes banget hari ini'
+    benar=kesehatan_kucing | aturan=fallback X | ml=fallback X
+- 'obat cacing untuk kucing perlu gak'
+    benar=kesehatan_kucing | aturan=vaksin_steril X | ml=vaksin_steril X
+- 'kucing saya habis ditabrak motor'
+    benar=darurat_kesehatan | aturan=darurat_kesehatan | ml=fallback X
+- 'cara merawat kucing yang baru lahir'
+    benar=perawatan_anak_kucing | aturan=perawatan_anak_kucing | ml=fallback X
+- 'anak kucing umur berapa bisa makan makanan biasa'
+    benar=perawatan_anak_kucing | aturan=makanan_kucing X | ml=perawatan_anak_kucing
+- 'cara membuat kucing tenang'
+    benar=stres_adaptasi | aturan=minum_kucing X | ml=fallback X
+- 'kucing takut sama suara petasan'
+    benar=stres_adaptasi | aturan=perilaku_kucing X | ml=stres_adaptasi
+- 'kucingku kayak cemas terus dan sembunyi'
+    benar=stres_adaptasi | aturan=perilaku_kucing X | ml=perilaku_kucing X
+- 'gimana caranya biar kucing tetap adem di rumah'
+    benar=suhu_cuaca | aturan=fallback X | ml=fallback X
+- 'kucing jantan bisa dikebiri umur berapa'
+    benar=vaksin_steril | aturan=mandi_kucing X | ml=vaksin_steril
+- 'jam berapa sekarang'
+    benar=fallback | aturan=jadwal_makan X | ml=fallback

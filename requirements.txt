@@ -5,5 +5,7 @@ Flask-WTF>=1.2
 Authlib>=1.3
 requests>=2.31
 python-dotenv>=1.0
+scikit-learn>=1.3
+joblib>=1.3
 # Opsional bila memakai MySQL:
 # PyMySQL>=1.1
